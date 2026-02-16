@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>STUDION - Notices</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-100">
+  <div class="min-h-screen flex">
+    <aside class="w-64 bg-white p-6 border-r">
+      <h2 class="font-bold text-lg mb-4">STUDION</h2>
+      <nav class="space-y-2">
+        <a href="dashboard.html" class="block text-gray-700">Dashboard</a>
+        <a href="materials.html" class="block text-gray-700">Study Materials</a>
+        <a href="complaints.html" class="block text-gray-700">Complaints</a>
+        <a href="gpa.html" class="block text-gray-700">GPA Calculator</a>
+        <a href="profile.html" class="block text-gray-700">Profile</a>
+      </nav>
+    </aside>
+    <main class="flex-1 p-8">
+      <h1 class="text-2xl font-bold mb-4">Notices</h1>
+      <div id="noticesList" class="space-y-4"></div>
+      <hr class="my-6">
+      <h2 class="text-xl font-semibold mb-2">Create Notice</h2>
+      <form id="createNotice" class="space-y-3 max-w-lg">
+        <input id="title" class="w-full border p-2 rounded" placeholder="Title" required>
+        <textarea id="description" class="w-full border p-2 rounded" placeholder="Description" required></textarea>
+        <button class="bg-blue-600 text-white px-4 py-2 rounded">Create</button>
+      </form>
+    </main>
+  </div>
+  <script src="notices.js"></script>
+</body>
+</html>

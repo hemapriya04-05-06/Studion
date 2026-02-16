@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>STUDION - Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-100">
+  <div class="min-h-screen flex">
+    <aside class="w-64 bg-white p-6 border-r">
+      <h2 class="font-bold text-lg mb-4">STUDION</h2>
+      <nav class="space-y-2">
+        <a href="notices.html" class="block text-gray-700">Notices</a>
+        <a href="materials.html" class="block text-gray-700">Study Materials</a>
+        <a href="complaints.html" class="block text-gray-700">Complaints</a>
+        <a href="gpa.html" class="block text-gray-700">GPA Calculator</a>
+        <a href="profile.html" class="block text-gray-700">Profile</a>
+        <a href="login.html" id="logout" class="block text-red-600">Logout</a>
+      </nav>
+    </aside>
+    <main class="flex-1 p-8">
+      <h1 class="text-2xl font-bold">Welcome to Studion!</h1>
+      <p class="mt-4">📚 Ready to learn something new today?.</p>
+    </main>
+  </div>
+  <script>
+    document.getElementById('logout').addEventListener('click', function(){
+      localStorage.removeItem('scap_user_id');
+    });
+  </script>
+</body>
+</html>
